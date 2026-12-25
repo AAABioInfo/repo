@@ -1,0 +1,29 @@
+/* Portal-only additions. Shell, tiles, chips and tables come from app.css. */
+.chip__icon { font-size: 11px; line-height: 1; }
+.chip--good::before, .chip--warning::before, .chip--serious::before, .chip--critical::before, .chip--neutral::before, .chip--info::before { display: none; }
+
+.table th.sortable { cursor: pointer; user-select: none; }
+.table th.sortable:hover { color: var(--text); }
+.table tr.is-clickable { cursor: pointer; }
+.table tr.is-selected td { background: var(--blue-tint); }
+
+.runs-layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 20px; align-items: start; }
+@media (max-width: 1000px) { .runs-layout { grid-template-columns: minmax(0, 1fr); } }
+
+.kv { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 16px; font-size: 14px; }
+.kv dt { color: var(--muted); font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; padding-top: 3px; }
+.kv dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+
+.spark { display: block; width: 120px; height: 28px; }
+
+.stage-group { display: flex; flex-direction: column; gap: 14px; }
+.stage-group h2 { font-size: 18px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+
+.btn--xs { min-height: 34px; padding: 0 14px; font-size: 13px; }
+.btn--danger { border: 1.5px solid #FBDDDA; color: #8E1C14; background: var(--white); }
+.btn--danger:hover { color: #8E1C14; border-color: #8E1C14; }
+
+.empty { padding: 24px; text-align: center; color: var(--muted); font-size: 14px; }
+
+/* Native <button> elements carry a UA background; the ghost style needs none. */
+button.btn--ghost { background: transparent; }
