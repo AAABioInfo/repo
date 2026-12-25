@@ -6,7 +6,7 @@ export default function Nav() {
   return (
     <nav className="col nav" aria-label="Main">
       <Link to="/" className="brand">
-        <Logo />
+        <Logo size={40} />
         {brand.name}
       </Link>
       <div className="nav__links">

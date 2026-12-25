@@ -7,7 +7,7 @@ export default function ToolBar() {
   return (
     <div className="band band--ink">
       <div className="col topbar">
-        <Link to="/" className="brand"><Logo />{brand.name}</Link>
+        <Link to="/" className="brand"><Logo size={40} />{brand.name}</Link>
         <div className="topbar__links">
           <NavLink to="/demo" className={({ isActive }) => (isActive ? 'is-active' : undefined)}>Forecast demo</NavLink>
           <NavLink to="/labs/motifs" className={({ isActive }) => (isActive ? 'is-active' : undefined)}>Motif lab</NavLink>

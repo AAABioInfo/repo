@@ -35,8 +35,9 @@ export default function Hero() {
         </defs>
         <rect width="100%" height="100%" fill="url(#hex)" />
       </svg>
-      <svg className="hero__lambda" aria-hidden="true" viewBox="0 0 200 260">
-        <path d="M30 20 L150 240 M98 150 L30 240" stroke="var(--paper)" strokeWidth="30" strokeLinecap="round" fill="none" />
+      <svg className="hero__lambda" aria-hidden="true" viewBox="200 180 640 640">
+        <path d="M367 248 H415 C462 248 488 276 510 330 L676 712 C694 752 716 760 762 760" fill="none" stroke="var(--paper)" strokeWidth="60" strokeLinejoin="round" />
+        <path d="M349 764 L393 764 L560 442 L514 428 Z" fill="var(--paper)" />
       </svg>
     </div>
   )

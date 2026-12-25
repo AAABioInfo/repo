@@ -15,8 +15,8 @@ export default function Sparkline({ values, label }) {
   const [lx, ly] = pts[pts.length - 1]
   return (
     <svg className="spark" viewBox={`0 0 ${w} ${h}`} role="img" aria-label={label}>
-      <polyline points={d} fill="none" stroke="#1F9E85" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
-      <circle cx={lx} cy={ly} r="3.5" fill="#FFFFFF" stroke="#1F9E85" strokeWidth="2" />
+      <polyline points={d} fill="none" stroke="#6FAE92" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
+      <circle cx={lx} cy={ly} r="3.5" fill="#FFFFFF" stroke="#6FAE92" strokeWidth="2" />
     </svg>
   )
 }

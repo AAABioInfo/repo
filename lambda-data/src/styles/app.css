@@ -46,7 +46,7 @@
 .chip--serious { background: #FDE6DC; color: #A33F1E; }
 .chip--critical { background: #FBDDDA; color: #8E1C14; }
 .chip--neutral { background: #E2EEE8; color: #4C6763; }
-.chip--info { background: var(--sea-tint); color: #0F6F5C; }
+.chip--info { background: var(--sea-tint); color: #2F7A5F; }
 
 /* Tables */
 .table-wrap { overflow-x: auto; }
