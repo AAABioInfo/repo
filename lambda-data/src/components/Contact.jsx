@@ -16,7 +16,7 @@ export default function Contact({ onSubmit }) {
     <section id="contact" className="band band--ink contact">
       <div className="col split contact__inner">
         <div className="split__lead">
-          <p className="eyebrow eyebrow--coral">Start here</p>
+          <p className="eyebrow eyebrow--gold">Start here</p>
           <h2 className="h-contact">Tell us what you're trying to decide.</h2>
           <p className="body-dim-ink" style={{ fontSize: 17, maxWidth: 460 }}>
             A 30-minute call. You bring the question, we bring a first read on what your data can already answer.
@@ -49,7 +49,7 @@ export default function Contact({ onSubmit }) {
                 <label htmlFor="c-msg">What are you trying to decide?</label>
                 <textarea id="c-msg" name="message" rows="4" />
               </div>
-              <button type="submit" className="btn btn--coral" style={{ alignSelf: 'flex-start' }}>Request a call</button>
+              <button type="submit" className="btn btn--gold" style={{ alignSelf: 'flex-start' }}>Request a call</button>
             </>
           )}
         </form>

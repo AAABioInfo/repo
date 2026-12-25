@@ -35,7 +35,7 @@ export default function Login() {
           <label htmlFor="login-password">Password</label>
           <input id="login-password" type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} />
         </div>
-        <button type="submit" className="btn btn--coral">Sign in</button>
+        <button type="submit" className="btn btn--gold">Sign in</button>
         <div style={{ borderTop: '1px solid var(--ink-line)', paddingTop: 16, display: 'flex', flexDirection: 'column', gap: 10 }}>
           <span className="login__hint">Or jump straight in</span>
           <button type="button" className="btn btn--paper btn--sm" onClick={() => go('client')}>Sign in as demo client ({demoAccounts.client.name})</button>

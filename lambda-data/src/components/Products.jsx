@@ -31,7 +31,7 @@ export default function Products() {
       <div className="col section" style={{ paddingTop: 96 }}>
         <div className="services__head">
           <div className="services__intro">
-            <p className="eyebrow eyebrow--coral">Software, not just slides</p>
+            <p className="eyebrow eyebrow--gold">Software, not just slides</p>
             <h2 className="h-section">Tools you can use today.</h2>
           </div>
           <p className="services__aside body-dim">Everything we build for clients runs as software. These three are open for anyone to try.</p>

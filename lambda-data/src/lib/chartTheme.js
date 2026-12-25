@@ -1,8 +1,8 @@
-// Chart palette for the app's light surfaces (#F5F4EF paper, #FFFFFF cards).
-// Validated with the dataviz palette checker: all hard checks pass; coral sits
+// Chart palette for the app's light surfaces (#F0F7F3 paper, #FFFFFF cards).
+// Validated with the dataviz palette checker: all hard checks pass; gold sits
 // below 3:1 on paper, so every chart that uses it also carries direct labels
 // or a table view (the "relief rule").
-export const series = ['#2F5BFF', '#FF6A3D', '#0E9F8A', '#8B5CF6']
+export const series = ['#1F9E85', '#C9951C', '#2F5BFF', '#D4588A']
 
 export const status = {
   good: '#1B8A3A',
@@ -12,12 +12,12 @@ export const status = {
 }
 
 export const chart = {
-  text: '#1A1D2B',
-  textSecondary: '#5B6078',
-  grid: '#E3E1D8',
-  axis: '#C9C7BE',
+  text: '#0F2322',
+  textSecondary: '#4C6763',
+  grid: '#D5E6DF',
+  axis: '#BFD3CC',
   surface: '#FFFFFF',
-  band: 'rgba(47, 91, 255, 0.14)',
+  band: 'rgba(31, 158, 133, 0.16)',
   font: "'Manrope', system-ui, sans-serif",
   mono: "'JetBrains Mono', ui-monospace, monospace",
 }
@@ -32,16 +32,16 @@ export const gridProps = { stroke: chart.grid, strokeDasharray: '2 4', vertical:
 
 export const tooltipStyle = {
   contentStyle: {
-    background: '#0B0F1F',
-    border: '1px solid #262D4A',
+    background: '#0B2A2B',
+    border: '1px solid #1F5250',
     borderRadius: 12,
-    color: '#F5F4EF',
+    color: '#F0F7F3',
     fontFamily: chart.font,
     fontSize: 13,
   },
-  labelStyle: { color: '#A7ADC6', fontFamily: chart.mono, fontSize: 11, letterSpacing: '0.08em' },
-  itemStyle: { color: '#F5F4EF' },
-  cursor: { stroke: '#A7ADC6', strokeDasharray: '3 4' },
+  labelStyle: { color: '#A6C8C0', fontFamily: chart.mono, fontSize: 11, letterSpacing: '0.08em' },
+  itemStyle: { color: '#F0F7F3' },
+  cursor: { stroke: '#A6C8C0', strokeDasharray: '3 4' },
 }
 
 export const fmt = {

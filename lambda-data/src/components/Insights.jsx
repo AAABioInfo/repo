@@ -6,7 +6,7 @@ export default function Insights() {
     <section id="insights" className="col section">
       <div className="insights__head">
         <div>
-          <p className="eyebrow eyebrow--blue">Insights</p>
+          <p className="eyebrow eyebrow--sea">Insights</p>
           <h2 className="h-section" style={{ fontSize: 'clamp(32px, 3.6vw, 44px)' }}>From the knowledge center</h2>
         </div>
         <a href="#insights" className="link-arrow">All articles <ArrowRight size={16} /></a>

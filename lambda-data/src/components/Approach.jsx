@@ -5,7 +5,7 @@ export default function Approach() {
     <section id="approach" className="band band--ink section">
       <div className="col split">
         <div className="split__lead">
-          <p className="eyebrow eyebrow--coral">Why Lambda-Data</p>
+          <p className="eyebrow eyebrow--gold">Why Lambda-Data</p>
           <h2 className="h-section">Senior people. Your cloud. No black boxes.</h2>
           <p className="body-dim-ink" style={{ fontSize: 17, maxWidth: 480 }}>
             We work as a partner inside your team, not a vendor outside it. Everything we build runs in accounts you

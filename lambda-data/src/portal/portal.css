@@ -5,7 +5,7 @@
 .table th.sortable { cursor: pointer; user-select: none; }
 .table th.sortable:hover { color: var(--text); }
 .table tr.is-clickable { cursor: pointer; }
-.table tr.is-selected td { background: var(--blue-tint); }
+.table tr.is-selected td { background: var(--sea-tint); }
 
 .runs-layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 20px; align-items: start; }
 @media (max-width: 1000px) { .runs-layout { grid-template-columns: minmax(0, 1fr); } }

@@ -103,7 +103,7 @@ export default function Demo() {
       <ToolBar />
       <div className="tool__head">
         <div className="col">
-          <p className="eyebrow eyebrow--blue">Live demo</p>
+          <p className="eyebrow eyebrow--sea">Live demo</p>
           <h1 className="h-tool">Forecast any series in your browser</h1>
           <p className="body-dim" style={{ maxWidth: 640, fontSize: 17 }}>
             Drop in a CSV with a date column and a number column. The model fits and forecasts right here in the page. Nothing is uploaded anywhere.
@@ -215,7 +215,7 @@ export default function Demo() {
                       <Tooltip {...tooltipStyle} formatter={(v, name) => (Array.isArray(v) ? [`${compact(v[0])} to ${compact(v[1])}`, 'Interval'] : [compact(v), name])} />
                       <Legend verticalAlign="bottom" height={36} wrapperStyle={{ paddingTop: 8 }} iconType="plainline" formatter={(v) => ({ actual: 'Actual', fitted: 'Fitted', forecast: 'Forecast', band: `${Math.round(level * 100)}% interval` }[v] ?? v)} />
                       <Area type="monotone" dataKey="band" stroke="none" fill={chart.band} isAnimationActive={false} legendType="rect" connectNulls={false} />
-                      <Line type="monotone" dataKey="fitted" stroke="#A7ADC6" strokeWidth={1.25} strokeDasharray="4 4" dot={false} isAnimationActive={false} />
+                      <Line type="monotone" dataKey="fitted" stroke="#A6C8C0" strokeWidth={1.25} strokeDasharray="4 4" dot={false} isAnimationActive={false} />
                       <Line type="monotone" dataKey="actual" stroke={series[0]} strokeWidth={2} dot={false} activeDot={{ r: 5, stroke: chart.surface, strokeWidth: 2 }} isAnimationActive={false} />
                       <Line type="monotone" dataKey="forecast" stroke={series[1]} strokeWidth={2} dot={false} activeDot={{ r: 5, stroke: chart.surface, strokeWidth: 2 }} isAnimationActive={false} />
                       {lastActualLabel && (

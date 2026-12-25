@@ -77,7 +77,7 @@ export default function MotifLab() {
       <ToolBar />
       <header className="tool__head">
         <div className="col">
-          <p className="eyebrow eyebrow--coral">Lambda Labs · Bioinformatics</p>
+          <p className="eyebrow eyebrow--gold">Lambda Labs · Bioinformatics</p>
           <h1 className="h-tool">Count motifs across every record in a FASTA file.</h1>
           <p className="lede body-dim">
             Paste or drop a FASTA file, list the motifs you care about, and get counts and positions per record.
@@ -108,7 +108,7 @@ export default function MotifLab() {
                 rows={10}
                 spellCheck={false}
                 placeholder=">seq1&#10;ATGCGATATAGCGC"
-                style={{ font: '13px/1.5 var(--font-mono)', border: '1px solid var(--paper-line)', borderRadius: 12, padding: 12, resize: 'vertical', color: 'var(--text)', background: '#FAFAF7' }}
+                style={{ font: '13px/1.5 var(--font-mono)', border: '1px solid var(--paper-line)', borderRadius: 12, padding: 12, resize: 'vertical', color: 'var(--text)', background: '#F6FAF8' }}
               />
             </section>
 
@@ -121,7 +121,7 @@ export default function MotifLab() {
                 onChange={(e) => setMotifText(e.target.value)}
                 rows={6}
                 spellCheck={false}
-                style={{ font: '13px/1.5 var(--font-mono)', border: '1px solid var(--paper-line)', borderRadius: 12, padding: 12, resize: 'vertical', color: 'var(--text)', background: '#FAFAF7' }}
+                style={{ font: '13px/1.5 var(--font-mono)', border: '1px solid var(--paper-line)', borderRadius: 12, padding: 12, resize: 'vertical', color: 'var(--text)', background: '#F6FAF8' }}
               />
               <label className="row" style={{ gap: 8, fontSize: 14 }}>
                 <input type="checkbox" checked={bothStrands} onChange={(e) => setBothStrands(e.target.checked)} />
@@ -158,7 +158,7 @@ export default function MotifLab() {
                       <CartesianGrid {...gridProps} horizontal={false} vertical />
                       <XAxis type="number" {...axisProps} allowDecimals={false} />
                       <YAxis type="category" dataKey="motif" width={120} tick={{ ...axisProps.tick, fontFamily: chart.mono }} axisLine={false} tickLine={false} />
-                      <Tooltip {...tooltipStyle} cursor={{ fill: 'rgba(11,15,31,0.04)' }} formatter={(v) => [fmt.int(v), 'hits']} />
+                      <Tooltip {...tooltipStyle} cursor={{ fill: 'rgba(11,42,43,0.04)' }} formatter={(v) => [fmt.int(v), 'hits']} />
                       <Bar dataKey="count" fill={series[0]} radius={[0, 4, 4, 0]} barSize={18} isAnimationActive={false}>
                         <LabelList dataKey="count" position="right" style={{ fill: chart.text, fontSize: 12, fontFamily: chart.font }} />
                       </Bar>
@@ -193,7 +193,7 @@ export default function MotifLab() {
                       </thead>
                       <tbody>
                         {result.records.map((r) => (
-                          <tr key={r.id} onClick={() => setSelected(r.id)} style={{ cursor: 'pointer', background: selectedRecord?.id === r.id ? 'var(--blue-tint)' : undefined }}>
+                          <tr key={r.id} onClick={() => setSelected(r.id)} style={{ cursor: 'pointer', background: selectedRecord?.id === r.id ? 'var(--sea-tint)' : undefined }}>
                             <td><button type="button" onClick={() => setSelected(r.id)} style={{ all: 'unset', cursor: 'pointer', fontWeight: 600 }}>{r.id}</button></td>
                             <td className="num">{fmt.int(r.length)}</td>
                             <td className="num">{fmt.pct(r.gc, 0)}</td>

@@ -6,7 +6,7 @@ export default function Services() {
     <section id="services" className="col section">
       <div className="services__head">
         <div className="services__intro">
-          <p className="eyebrow eyebrow--blue">What we do</p>
+          <p className="eyebrow eyebrow--sea">What we do</p>
           <h2 className="h-section">Four ways in. One outcome: decisions you can defend.</h2>
         </div>
         <p className="services__aside body-dim">
